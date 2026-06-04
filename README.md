@@ -2,7 +2,7 @@
 
 A full-stack AI-powered career assistance platform built with Next.js 15. Helps users with resume building, interview preparation, and career guidance powered by Google Gemini AI.
 
-**Author: Rahul Krishna**
+**Author: Prithwi Raj Mal**
 
 ---
 
